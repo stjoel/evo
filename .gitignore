@@ -1,4 +1,5 @@
 *.err
 *.out
+*.log
 nvidia-sandbox/
 *.sif
