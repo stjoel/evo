@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/joelb/projects/evo/./main.py", line 2, in <module>
+    from evo2 import Evo2
+  File "/home/joelb/.local/lib/python3.10/site-packages/evo2/__init__.py", line 1, in <module>
+    from .models import Evo2
+  File "/home/joelb/.local/lib/python3.10/site-packages/evo2/models.py", line 12, in <module>
+    from vortex.model.model import StripedHyena
+  File "/home/joelb/.local/lib/python3.10/site-packages/vortex/model/model.py", line 15, in <module>
+    from vortex.model.layers import (
+  File "/home/joelb/.local/lib/python3.10/site-packages/vortex/model/layers.py", line 10, in <module>
+    from transformer_engine.pytorch import Linear
+  File "/home/joelb/.local/lib/python3.10/site-packages/transformer_engine/__init__.py", line 11, in <module>
+    import transformer_engine.common
+  File "/home/joelb/.local/lib/python3.10/site-packages/transformer_engine/common/__init__.py", line 386, in <module>
+    sanity_checks_for_pypi_installation()
+  File "/home/joelb/.local/lib/python3.10/site-packages/transformer_engine/common/__init__.py", line 215, in sanity_checks_for_pypi_installation
+    raise RuntimeError(
+RuntimeError: Found empty `transformer-engine` meta package installed. Install `transformer-engine` with framework extensions via'pip3 install --no-build-isolation transformer-engine[pytorch,jax]==VERSION' or 'pip3 install transformer-engine[core]` for the TE core lib only. The `core_cu12` or `core_cu13` extra deps can be used to specify CUDA version for the TE core lib.
