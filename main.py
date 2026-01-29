@@ -1,9 +1,10 @@
-import torch
-from evo2 import Evo2
-import os
 
+import os
 # Disable FP8 (forces FP16/FP32)
 os.environ["TRANSFORMER_ENGINE_DISABLE_FP8"] = "1"
+
+import torch
+from evo2 import Evo2
 
 def test_torch_and_cuda():
     print(f"Torch version: {torch.__version__}")

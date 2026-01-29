@@ -12,4 +12,4 @@
 # apptainer exec --nv --writable-tmpfs evo2-container.sif pip install .
   
 # Run
-apptainer exec --nv evo2-container.sif python3 -s main.py
+apptainer exec --nv ./nvidia-sandbox python3 -s main.py
